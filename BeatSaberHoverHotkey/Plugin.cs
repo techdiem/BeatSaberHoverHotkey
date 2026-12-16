@@ -57,7 +57,7 @@ namespace HoverHotkey
             BSMLSettings.Instance.AddSettingsMenu("HoverHotkey", "HoverHotkey.UI.ConfigView.bsml", ConfigView.instance);
         }
 
-        private void BSEvents_lateMenuSceneLoadedFresh(ScenesTransitionSetupDataSO obj)
+        private void BSEvents_lateMenuSceneLoadedFresh(ScenesTransitionSetupData obj)
         {
             startupReady = true;
             FloatingButtonController.Instance.ShowHotkeyWindow();

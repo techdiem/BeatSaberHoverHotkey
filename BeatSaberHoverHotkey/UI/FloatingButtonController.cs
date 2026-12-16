@@ -47,7 +47,7 @@ namespace HoverHotkey.UI
             }
         }
 
-        private void BSEvents_earlyMenuSceneLoadedFresh(ScenesTransitionSetupDataSO obj)
+        private void BSEvents_earlyMenuSceneLoadedFresh(ScenesTransitionSetupData obj)
         {
             if (HotkeyScreen != null)
             {
